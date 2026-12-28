@@ -1,0 +1,16 @@
+{
+	"messages": {
+		"export.title": "数据导出",
+		"export.about": "以开放格式导出个人或站点公开内容。",
+		"export.login": "登录后可使用数据导出功能。",
+		"export.no_permission": "当前账号没有数据导出权限。",
+		"export.self_heading": "导出我的公开内容",
+		"export.self_desc": "包含你的个人资料及近期公开发表的帖子与回复。",
+		"export.site_heading": "管理员：导出全站公开内容",
+		"export.site_desc": "包含站点信息、公开版块、主题及楼层正文（不含私信与私密版块）。",
+		"export.format_json": "生成 JSON",
+		"export.format_markdown": "生成 Markdown",
+		"export.download": "下载文件",
+		"export.expires": "链接到期"
+	}
+}

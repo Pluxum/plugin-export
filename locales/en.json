@@ -1,0 +1,16 @@
+{
+	"messages": {
+		"export.title": "Data export",
+		"export.about": "Download personal or public site content in open formats.",
+		"export.login": "Sign in to export data.",
+		"export.no_permission": "Your account does not have permission to export data.",
+		"export.self_heading": "Export my public content",
+		"export.self_desc": "Includes your profile and recent public posts.",
+		"export.site_heading": "Staff: export public site content",
+		"export.site_desc": "Includes site info, public categories, threads, and post bodies (excludes DMs and private categories).",
+		"export.format_json": "Generate JSON",
+		"export.format_markdown": "Generate Markdown",
+		"export.download": "Download file",
+		"export.expires": "Expires"
+	}
+}

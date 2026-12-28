@@ -1,0 +1,16 @@
+{
+	"messages": {
+		"export.title": "Exportação de dados",
+		"export.about": "Transfira conteúdo pessoal ou público do site em formatos abertos.",
+		"export.login": "Inicie sessão para exportar dados.",
+		"export.no_permission": "A sua conta não tem permissão para exportar dados.",
+		"export.self_heading": "Exportar o meu conteúdo público",
+		"export.self_desc": "Inclui o seu perfil e as suas publicações públicas recentes.",
+		"export.site_heading": "Administração: exportar conteúdo público do site",
+		"export.site_desc": "Inclui informações do site, secções públicas, tópicos e publicações (exclui mensagens diretas e secções privadas).",
+		"export.format_json": "Gerar JSON",
+		"export.format_markdown": "Gerar Markdown",
+		"export.download": "Transferir ficheiro",
+		"export.expires": "Expira"
+	}
+}
